@@ -187,3 +187,7 @@ talosctl --talosconfig talosconfig -n 192.0.2.10 service ext-router
 
 The nodes are `Ready` with internal addresses from `198.18.0.0/24`, and both services are `Running`. If not,
 see [Troubleshooting](/troubleshooting/).
+
+All three nodes run the control plane, and Talos keeps ordinary pods off such nodes by default. Your own pods
+stay `Pending` until you add a worker or remove the `node-role.kubernetes.io/control-plane` taint. This is
+normal.
