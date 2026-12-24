@@ -1,0 +1,32 @@
+baseURL = "https://slipmesh.github.io/"
+locale = "en"
+title = "slipmesh"
+disableKinds = ["taxonomy", "term", "rss", "section"]
+enableRobotsTXT = true
+
+[markup.highlight]
+codeFences = false
+
+[params]
+repo = "https://github.com/slipmesh"
+
+[[menus.main]]
+name = "Quick start"
+pageRef = "/quick-start"
+weight = 1
+[[menus.main]]
+name = "KubeSpan or slipmesh"
+pageRef = "/kubespan-alternative"
+weight = 2
+[[menus.main]]
+name = "OSPF and BIRD"
+pageRef = "/talos-ospf-bird"
+weight = 3
+[[menus.main]]
+name = "AmneziaWG"
+pageRef = "/amneziawg-talos"
+weight = 4
+[[menus.main]]
+name = "Troubleshooting"
+pageRef = "/troubleshooting"
+weight = 5
