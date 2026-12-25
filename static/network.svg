@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+<rect width="1400" height="960" fill="#ffffff"/>
+<line x1="440" y1="205" x2="640" y2="205" stroke="#dc2626" stroke-width="5" stroke-dasharray="14 10"/>
+<line x1="760" y1="205" x2="960" y2="205" stroke="#dc2626" stroke-width="5" stroke-dasharray="14 10"/>
+<line x1="682" y1="187" x2="718" y2="223" stroke="#dc2626" stroke-width="7"/>
+<line x1="718" y1="187" x2="682" y2="223" stroke="#dc2626" stroke-width="7"/>
+<text x="700" y="160" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#dc2626" text-anchor="middle">link down</text>
+<polyline points="240,370 240,755 500,755" fill="none" stroke="#16a34a" stroke-width="7"/>
+<polyline points="1160,370 1160,755 900,755" fill="none" stroke="#16a34a" stroke-width="7"/>
+<text x="700" y="480" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#16a34a" text-anchor="middle">traffic between node-a and node-b</text>
+<text x="700" y="512" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#16a34a" text-anchor="middle">goes through node-c</text>
+<text x="215" y="800" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">WireGuard tunnel</text>
+<text x="1185" y="800" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">WireGuard tunnel</text>
+<text x="700" y="262" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">WireGuard tunnel</text>
+<rect x="40" y="40" width="400" height="330" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="240.0" y="78" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#64748b" text-anchor="middle">provider 1</text>
+<text x="240.0" y="114" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="bold" fill="#0f172a" text-anchor="middle">node-a</text>
+<rect x="60" y="136" width="360" height="46" rx="8" fill="#dbeafe"/>
+<text x="240.0" y="166" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#1e3a8a" text-anchor="middle">kubelet, etcd, pods</text>
+<rect x="60" y="192" width="360" height="46" rx="8" fill="#dcfce7"/>
+<text x="240.0" y="222" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#14532d" text-anchor="middle">internal address 198.18.0.1</text>
+<rect x="60" y="248" width="360" height="46" rx="8" fill="#dcfce7"/>
+<text x="240.0" y="278" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#14532d" text-anchor="middle">OSPFv3 + BFD, iBGP</text>
+<rect x="60" y="304" width="360" height="46" rx="8" fill="#e2e8f0"/>
+<text x="240.0" y="334" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="middle">public address 192.0.2.10</text>
+<rect x="960" y="40" width="400" height="330" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="1160.0" y="78" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#64748b" text-anchor="middle">provider 2</text>
+<text x="1160.0" y="114" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="bold" fill="#0f172a" text-anchor="middle">node-b</text>
+<rect x="980" y="136" width="360" height="46" rx="8" fill="#dbeafe"/>
+<text x="1160.0" y="166" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#1e3a8a" text-anchor="middle">kubelet, etcd, pods</text>
+<rect x="980" y="192" width="360" height="46" rx="8" fill="#dcfce7"/>
+<text x="1160.0" y="222" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#14532d" text-anchor="middle">internal address 198.18.0.2</text>
+<rect x="980" y="248" width="360" height="46" rx="8" fill="#dcfce7"/>
+<text x="1160.0" y="278" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#14532d" text-anchor="middle">OSPFv3 + BFD, iBGP</text>
+<rect x="980" y="304" width="360" height="46" rx="8" fill="#e2e8f0"/>
+<text x="1160.0" y="334" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="middle">public address 198.51.100.20</text>
+<rect x="500" y="590" width="400" height="330" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="700.0" y="628" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#64748b" text-anchor="middle">provider 3</text>
+<text x="700.0" y="664" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="28" font-weight="bold" fill="#0f172a" text-anchor="middle">node-c</text>
+<rect x="520" y="686" width="360" height="46" rx="8" fill="#dbeafe"/>
+<text x="700.0" y="716" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#1e3a8a" text-anchor="middle">kubelet, etcd, pods</text>
+<rect x="520" y="742" width="360" height="46" rx="8" fill="#dcfce7"/>
+<text x="700.0" y="772" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#14532d" text-anchor="middle">internal address 198.18.0.3</text>
+<rect x="520" y="798" width="360" height="46" rx="8" fill="#dcfce7"/>
+<text x="700.0" y="828" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#14532d" text-anchor="middle">OSPFv3 + BFD, iBGP</text>
+<rect x="520" y="854" width="360" height="46" rx="8" fill="#e2e8f0"/>
+<text x="700.0" y="884" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="middle">public address 203.0.113.30</text>
+</svg>
