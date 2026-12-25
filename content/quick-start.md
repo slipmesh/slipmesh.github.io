@@ -86,12 +86,12 @@ internal_ports:                  # closed on the public interface
 Create the keys, check the files and generate a patch for each node:
 
 ```bash
-slipmesh mint --in mesh.yaml --edit secrets.yaml
-slipmesh check --in mesh.yaml secrets.yaml
-slipmesh-talos generate --in mesh.yaml secrets.yaml
+slipmesh mint --in mesh.yaml --edit mesh-secrets.yaml
+slipmesh check --in mesh.yaml mesh-secrets.yaml
+slipmesh-talos generate --in mesh.yaml mesh-secrets.yaml
 ```
 
-`secrets.yaml` and `patches/` hold private keys. Do not commit them unencrypted.
+`mesh-secrets.yaml` and `patches/` hold private keys. Do not commit them unencrypted.
 
 ## 2. Generate the Talos config
 
