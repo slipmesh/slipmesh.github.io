@@ -111,7 +111,7 @@ machine:
 apiVersion: v1alpha1
 kind: UnattendedInstallConfig
 installer:
-  image: ghcr.io/slipmesh/talos-installer:v1.15.0-sm.1
+  image: ghcr.io/slipmesh/talos-installer:v1.15.0-sm.2
 provisioning:
   diskSelector:
     match: disk.dev_path == "/dev/sda"
@@ -165,7 +165,7 @@ node before going on:
 
 ```bash
 talosctl --talosconfig talosconfig -e 192.0.2.10 -n 192.0.2.10 upgrade --drain=false --wait=false \
-  --image ghcr.io/slipmesh/talos-installer:v1.15.0-sm.1
+  --image ghcr.io/slipmesh/talos-installer:v1.15.0-sm.2
 ```
 
 Both flags are required here: there is no Kubernetes to drain, and the node is not ready until etcd starts. The
