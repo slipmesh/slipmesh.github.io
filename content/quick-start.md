@@ -164,11 +164,16 @@ already had a Talos image, from the provider or written in rescue mode, keeps th
 node before going on:
 
 ```bash
-talosctl --talosconfig talosconfig -e 192.0.2.10 -n 192.0.2.10 upgrade --drain=false \
+talosctl --talosconfig talosconfig -e 192.0.2.10 -n 192.0.2.10 upgrade --drain=false --wait=false \
   --image ghcr.io/slipmesh/talos-installer:v1.15.0-sm.1
 ```
 
-`--drain=false` is required here, because there is no Kubernetes to drain yet.
+Both flags are required here: there is no Kubernetes to drain, and the node is not ready until etcd starts. The
+node reboots in the background. Go on when this says `Running` on every such node:
+
+```bash
+talosctl --talosconfig talosconfig -e 192.0.2.10 -n 192.0.2.10 service ext-mesh
+```
 
 Then start etcd once, on one node, and get the kubeconfig:
 
