@@ -27,11 +27,15 @@ runs a stock Talos kernel with a slipmesh extension, or the other way round.
 
 Take the installer and all extensions with kernel modules from the same slipmesh release.
 
+## Error loading module "amneziawg": module not found
+
+The node runs the stock Talos image. If the disk already had Talos when the config was applied, the image from
+`UnattendedInstallConfig` is not installed. Upgrade the node to slipmesh's installer, as in
+[step 4 of the quick start](/quick-start/#4-apply-the-configs).
+
 ## A node does not come back after installing over a running system
 
-The old system can write to the disk after the new image is there, for example its ext4 journal. Freeze the
-filesystems before writing the image and reboot hard right after, or write the image from the provider's
-rescue mode.
+Write the image from the provider's rescue mode instead.
 
 ## Nodes stay NotReady
 

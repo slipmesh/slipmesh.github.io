@@ -6,8 +6,8 @@ description: Build a Kubernetes cluster from three VMs at different providers wi
 The result is a three-node Kubernetes cluster whose nodes talk over their own encrypted, routed network. Each
 node is at its own provider and runs the control plane.
 
-> The configs on this page pass `slipmesh check` and `talosctl validate`. If a step does not work for you,
-> open an issue in [talos-installer](https://github.com/slipmesh/talos-installer/issues).
+> If a step does not work for you, open an issue in
+> [talos-installer](https://github.com/slipmesh/talos-installer/issues).
 
 ## What you need
 
@@ -26,8 +26,8 @@ Both are also attached to the releases as ready binaries for Linux.
 ## 1. Describe the network
 
 Save this as `mesh.yaml` and put your own addresses in. The addresses here are documentation ranges: for
-`loopback`, take any private range that is free in your networks, and use the same one in
-the next step. Every node has two links, so any one of them can fail.
+`loopback` and `tunnel`, take two private ranges that are free in your networks, and use the `loopback` one in
+the next step too. Every node has two links, so any one of them can fail.
 
 ```yaml
 slipmesh:
@@ -38,6 +38,8 @@ addressing:
   loopback:                      # internal addresses of the nodes
     ipv4: 198.18.0.0/24
     ipv6: 3fff:0:0:1::/64
+  tunnel:                        # addresses on the links, kube-proxy needs them
+    ipv4: 198.18.1.0/24
 routing:
   bgp:
     as: 64500
@@ -144,12 +146,9 @@ talosctl gen config demo https://api.example.com:6443 \
 
 ## 3. Boot Talos on the machines
 
-How to do it depends on the provider: upload an image, write one from rescue mode, or replace the running
-system. The Talos documentation has
+How to do it depends on the provider: start the machine from a Talos image, boot the ISO, or write the disk
+image from rescue mode. The Talos documentation has
 [instructions for many platforms](https://docs.siderolabs.com/talos/v1.15/platform-specific-installations/).
-
-When you replace a running system, the old system can still write to the disk after the new image is there.
-Freeze its filesystems before writing, and reboot hard right after.
 
 ## 4. Apply the configs
 
@@ -159,6 +158,17 @@ patch:
 ```bash
 talosctl apply-config --insecure -n 192.0.2.10 -f controlplane.yaml -p @patches/node-a.yaml
 ```
+
+A machine booted from the ISO or over the network now installs slipmesh's image by itself. A machine whose disk
+already had a Talos image, from the provider or written in rescue mode, keeps the stock one. Upgrade every such
+node before going on:
+
+```bash
+talosctl --talosconfig talosconfig -e 192.0.2.10 -n 192.0.2.10 upgrade --drain=false \
+  --image ghcr.io/slipmesh/talos-installer:v1.15.0-sm.1
+```
+
+`--drain=false` is required here, because there is no Kubernetes to drain yet.
 
 Then start etcd once, on one node, and get the kubeconfig:
 
