@@ -57,4 +57,4 @@ talosctl -n 192.0.2.10 get links
 ## Other platforms
 
 Packages for OpenWrt, with the kernel module and LuCI support, have their own
-[install page](https://slipmesh.github.io/openwrt/).
+[install page](https://slipmesh.net/openwrt/).

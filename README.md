@@ -1,6 +1,6 @@
 # slipmesh.github.io
 
-The site of [slipmesh](https://github.com/slipmesh), <https://slipmesh.github.io>, built with [Hugo](https://gohugo.io).
+The site of [slipmesh](https://github.com/slipmesh), <https://slipmesh.net>, built with [Hugo](https://gohugo.io).
 Pages are in `content/`, the one template is `layouts/all.html`.
 
 ## Preview
@@ -14,7 +14,7 @@ The site is then at <http://localhost:1313>.
 ## Publishing
 
 A push to `main` builds the site and publishes it to GitHub Pages. In the repository's settings, the source of
-Pages has to be GitHub Actions.
+Pages has to be GitHub Actions and the custom domain `slipmesh.net`.
 
 ## License
 
