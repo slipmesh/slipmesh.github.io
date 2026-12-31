@@ -18,11 +18,11 @@ builds the kernel and the module together, and signature checking stays on.
 A node gets the kernel and the extensions by upgrading to slipmesh's installer of the same Talos version:
 
 ```bash
-talosctl -n 192.0.2.10 upgrade --image ghcr.io/slipmesh/talos-installer:v1.15.0-sm.2
+talosctl -n 192.0.2.10 upgrade --image ghcr.io/slipmesh/talos-installer:v1.15.0-sm.3
 ```
 
 Siderolabs extensions with kernel modules, such as ZFS, DRBD and NVIDIA, have to come from
-`ghcr.io/slipmesh/talos-installer/extensions/<name>:v1.15.0-sm.2`. The modules in siderolabs' own images are
+`ghcr.io/slipmesh/talos-installer/extensions/<name>:v1.15.0-sm.3`. The modules in siderolabs' own images are
 signed with another key, and this kernel does not load them. The README of talos-installer shows how to build
 [an installer with more extensions](https://github.com/slipmesh/talos-installer#an-installer-with-more-extensions).
 
