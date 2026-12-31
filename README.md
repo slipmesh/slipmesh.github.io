@@ -1,7 +1,9 @@
 # slipmesh.github.io
 
 The site of [slipmesh](https://github.com/slipmesh), <https://slipmesh.net>, built with [Hugo](https://gohugo.io).
-Pages are in `content/`, the one template is `layouts/all.html`.
+Pages are in `content/`, the one template is `layouts/all.html`. The
+[SvarogLab site](https://github.com/SvarogLab/svaroglab.github.io) uses the same template, styles and workflow: change
+them in both repositories. What differs between the sites is in `hugo.toml` and `content/`.
 
 ## Preview
 

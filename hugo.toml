@@ -9,6 +9,8 @@ codeFences = false
 
 [params]
 repo = "https://github.com/slipmesh"
+image = "network.png"
+footer = "slipmesh is open source, MIT or Apache-2.0. Not affiliated with Sidero Labs or the AmneziaWG project."
 
 [[menus.main]]
 name = "Quick start"
