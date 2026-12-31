@@ -1,6 +1,6 @@
 ---
 title: Kubernetes on plain VMs from different providers
-description: slipmesh builds the network of a Talos Linux Kubernetes cluster over public addresses, using WireGuard or AmneziaWG tunnels, OSPF and iBGP. No VPC, no managed control plane.
+description: slipmesh builds the network of a Talos Linux Kubernetes cluster over public addresses, with WireGuard or AmneziaWG tunnels, OSPF and iBGP. No VPC needed.
 ---
 
 slipmesh is a set of Talos Linux system extensions and tools that join machines at different providers into
