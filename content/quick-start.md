@@ -18,7 +18,7 @@ node is at its own provider and runs the control plane.
 
 ```bash
 cargo install --locked --git https://github.com/slipmesh/sliplib --tag v0.45.0 slipmesh
-cargo install --locked --git https://github.com/slipmesh/talos-extensions --tag v1.15.0+sm.1 slipmesh-talos
+cargo install --locked --git https://github.com/slipmesh/talos-extensions --tag v1.15.0+sm.2 slipmesh-talos
 ```
 
 Both are also attached to the releases as ready binaries for Linux.
